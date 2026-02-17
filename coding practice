@@ -1,0 +1,12 @@
+let str = "hello";
+let reversedStr = str.split('').reverse().join('');
+console.log(reversedStr);
+
+//olleh
+
+ 
+//Reverse a word
+
+let wrdStr = "hello world on github repo Testing";
+let revWrdStr = wrdStr.split(' ').reverse().join(' ');
+console.log(revWrdStr);
