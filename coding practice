@@ -10,3 +10,26 @@ console.log(reversedStr);
 let wrdStr = "hello world on github repo Testing";
 let revWrdStr = wrdStr.split(' ').reverse().join(' ');
 console.log(revWrdStr);
+
+
+//Arrays Are Already Sorted
+
+
+ let a = [2,3,6,8];
+ let b = [1,4,5,7,9,10];
+ let c = [];
+ 
+ let i = 0, j = 0;
+ 
+ while( i < a.length && j < b.length){
+   if( a[i] < b[j]){
+     c.push(a[i++]);
+  }else{
+     c.push(b[j++]);
+  }
+ }
+
+while( i < a.length ) c.push(a[i++]);
+while( j < b.length ) c.push(b[j++]);
+
+console.log(c);
